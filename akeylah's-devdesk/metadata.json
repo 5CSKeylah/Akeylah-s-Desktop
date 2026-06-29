@@ -1,0 +1,6 @@
+{
+  "name": "Akeylah's DevDesk",
+  "description": "A premium developer dashboard and personal SaaS product planner featuring task boards, learning trackers, markdown documentations, code asset libraries, and integrated AI-assisted flowchart generators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
